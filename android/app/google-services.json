@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "195048593788",
+    "project_id": "finalproject-1160a",
+    "storage_bucket": "finalproject-1160a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:195048593788:android:d9539ecb940a81edbbacf9",
+        "android_client_info": {
+          "package_name": "estrella.luna.finalproject"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAqDBMEFqzmWl7szrSEZ7bhjTgeneOVj74"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
